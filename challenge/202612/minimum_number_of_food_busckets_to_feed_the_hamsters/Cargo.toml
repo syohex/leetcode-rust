@@ -1,0 +1,6 @@
+[package]
+name = "minimum_number_of_food_busckets_to_feed_the_hamsters"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

@@ -1,0 +1,6 @@
+[package]
+name = "maximum_product_of_three_elements_after_one_replacement"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

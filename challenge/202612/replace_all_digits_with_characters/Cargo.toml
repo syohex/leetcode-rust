@@ -1,0 +1,6 @@
+[package]
+name = "replace_all_digits_with_characters"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

@@ -1,0 +1,6 @@
+[package]
+name = "traffic_signal_color"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
